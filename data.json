@@ -1,0 +1,12 @@
+{
+  "backgroundVideo": "background.mp4",
+  "songs": [
+    { "file": "song1.mp3", "title": "Foreign",  "artist": "lungskull" },
+    { "file": "song2.mp3", "title": "Met Her on the Internet", "artist": "kempachii" },
+    { "file": "song3.mp3", "title": "Soda Candy",    "artist": "dolldamage" },
+    { "file": "song4.mp3", "title": "а пока мне 16",     "artist": "v17" },
+    { "file": "song5.mp3", "title": "Shawty",     "artist": "IDK" },
+    { "file": "song6.mp3", "title": "Brega do love",     "artist": "nxxkz" }
+    
+  ]
+}
